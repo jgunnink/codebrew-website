@@ -1,0 +1,34 @@
+{{ define "main" }}
+<div class="news-topbar b-bottom mono">
+  <a href="/" class="news-back-link">&larr; HOME</a>
+  <div class="news-topbar-meta">
+    <span>LAST UPDATED</span>
+    <span class="news-meta-sep" aria-hidden="true">//</span>
+    <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "02 Jan 2006" }}</time>
+  </div>
+</div>
+
+<article class="news-article">
+  <header class="news-article-header b-bottom">
+    <div class="news-article-header-inner">
+      <h1>{{ .Title }}</h1>
+
+      {{- with .Params.summary }}
+      <p class="news-article-lead">{{ . }}</p>
+      {{- end }}
+
+      <div class="news-article-byline mono">
+        <span>{{ .Site.Params.legalName }}</span>
+        <span class="news-meta-sep" aria-hidden="true">//</span>
+        <span>ABN {{ .Site.Params.abn }}</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="news-article-body b-bottom">
+    <div class="prose">
+      {{ .Content }}
+    </div>
+  </div>
+</article>
+{{ end }}
