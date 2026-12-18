@@ -4,7 +4,7 @@ date = 2026-12-16
 lastmod = 2026-12-16
 layout = "legal"
 summary = "Privacy policy and player support for Pipeworks by Code Brew Studio Pty Ltd."
-description = "Privacy policy and support information for Pipeworks by Code Brew Studio Pty Ltd, covering local game storage, Google AdMob advertising, and in-app purchases."
+description = "Privacy policy and support information for Pipeworks by Code Brew Studio Pty Ltd, covering local game storage, anonymous gameplay analytics, Google AdMob advertising, and in-app purchases."
 +++
 
 ## Privacy Policy
@@ -14,6 +14,10 @@ description = "Privacy policy and support information for Pipeworks by Code Brew
 ### Local Game Data
 - Your campaign progress, star ratings, high scores, player name, and audio or theme preferences are stored locally on your device.
 - Code Brew Studio Pty Ltd does not operate user accounts or store personal player profiles on its own servers. Uninstalling the app removes this local data.
+
+### Anonymous Gameplay Analytics
+- Pipeworks sends cookie-free, account-free aggregate gameplay events (such as screens visited, stages started or cleared, and feature usage) to Code Brew Studio Pty Ltd's first-party analytics service (**Readout**, hosted at `in.readout.au`) to help us balance level difficulty and improve the game.
+- Readout does not collect device advertising identifiers (IDFA or Advertising ID), persistent user IDs, raw IP addresses, or your Arcade player name.
 
 ### Advertising (Google AdMob)
 - The free version of Pipeworks displays third-party ads (interstitials and optional rewarded ads) served by **Google AdMob** (Google LLC).
