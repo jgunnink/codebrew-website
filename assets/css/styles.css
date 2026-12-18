@@ -1565,6 +1565,17 @@ footer {
   font-size: 0.75rem;
 }
 
+.pw-store-badge--live {
+  border-color: #22d3ee;
+  background: #152536;
+  color: #ffffff;
+}
+
+.pw-store-badge--live:hover {
+  background: #1d344c;
+  border-color: #67e8f9;
+}
+
 .pw-hero-actions {
   display: flex;
   flex-wrap: wrap;
