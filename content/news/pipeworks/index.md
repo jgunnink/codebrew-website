@@ -1,5 +1,5 @@
 ---
-title: "Pipeworks: A Holiday Puzzle Game (No Login Required)"
+title: "Pipeworks: A Holiday Puzzle Game"
 date: 2026-12-21T13:00:00+08:00
 draft: false
 summary: "A zen, offline water-pipes puzzle game for iOS and Android. No account, no login screen, and no banner ads."
